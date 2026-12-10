@@ -234,13 +234,13 @@ Aluminum 296.0 is cheap, light and holds up well against fresh water, which suit
 ## Reflection
 
 **What other environmental, economic, safety or aesthetic factors would you consider in a design you were going to manufacture and sell?**
-**[DRAFT – edit to your own words]** Ergonomics matter a lot: a 32 in handle is long, so grip comfort, overall size and storage would need attention. Safety would include how the wrench fails if overloaded (bending rather than snapping), calibration drift over time, and readability of the scale. On the economic side, I would consider manufacturing method and volume (casting vs. machining from bar stock), finishing, and packaging. Environmentally, I would look at the energy used in production, the use of recycled aluminum, and end-of-life recycling.
+ Ergonomics matter a lot: a 32 in handle is long, so grip comfort, overall size and storage would need attention. Safety would include how the wrench fails if overloaded (bending rather than snapping), calibration drift over time, and readability of the scale. On the economic side, I would consider manufacturing method and volume (casting vs. machining from bar stock), finishing, and packaging. Environmentally, I would look at the energy used in production, the use of recycled aluminum, and end-of-life recycling.
 
 **What additional information, knowledge and skills would you need to fully design, cost and manufacture this wrench?**
-**[DRAFT]** I would need to understand manufacturing processes and their tolerances, real cost quotes from suppliers, design for manufacturing and assembly, the indicator mechanism and calibration, and relevant standards such as ISO 6789 for hand torque tools. I would also need test data on real parts, since material properties from a database don't capture variation from processing.
+ I would need to understand manufacturing processes and their tolerances, real cost quotes from suppliers, design for manufacturing and assembly, the indicator mechanism and calibration, and relevant standards such as ISO 6789 for hand torque tools. I would also need test data on real parts, since material properties from a database don't capture variation from processing.
 
 **Beyond Google and AI, how would you acquire that knowledge?**
-**[DRAFT]** I would talk to experienced engineers and machinists, contact material suppliers and manufacturers for data and quotes, read standards and technical handbooks (ASM handbooks, Machinery's Handbook), take relevant courses, and build and test prototypes to check my assumptions.
+ I would talk to experienced engineers and machinists, contact material suppliers and manufacturers for data and quotes, read standards and technical handbooks (ASM handbooks, Machinery's Handbook), take relevant courses, and build and test prototypes to check my assumptions.
 
 **Why is lifelong learning essential for engineers, and how will you approach it?**
-**[DRAFT]** Tools, materials and standards keep changing, and this project showed how much a first-cut design leaves out. I plan to keep learning through project teams and hands-on work, asking more experienced people for feedback, and taking on projects slightly outside what I already know.
+ Tools, materials and standards keep changing, and this project showed how much a first-cut design leaves out. I plan to keep learning through project teams and hands-on work, asking more experienced people for feedback, and taking on projects slightly outside what I already know.
