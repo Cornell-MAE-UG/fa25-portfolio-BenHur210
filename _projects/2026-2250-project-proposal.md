@@ -1,21 +1,10 @@
 ---
 layout: project
-description: Client Outline and Pitch for MAE2250 ODP
-image: assets/images/Spotted Lanternfly.jpeg
-fontsize: 11pt
-geometry: margin=1in
-papersize: letter
-pagestyle: empty
-header-includes:
-  - \pagenumbering{gobble}
-  - \linespread{0.9}
-  - \addtolength{\textwidth}{0.6in}
-  - \addtolength{\oddsidemargin}{-0.3in}
-  - \addtolength{\textheight}{0.6in}
-  - \addtolength{\topmargin}{-0.3in}
+title: "SWATR: Robotic Lanternfly Removal Arm"
+description: MAE 2250 client pitch for a robot-mounted spotted lanternfly removal tool
+technologies: [Client discovery, Concept design, Risk planning]
 ---
 
-# SWATR: A Scalable Robotic Lanternfly Removal Attachment
 **Team:** The Bug Busting Crew  
 **Client(s):** Cornell CALS Extension / E&J Gallo Winery / National Grape  
 
@@ -60,8 +49,6 @@ A robotic removal tool integrated into existing field robots would reduce labor 
 3. **Would you prefer a few high-capability tools or many simpler tools distributed across the field - and what constraints drive that?**  
    *Decision affected:* System architecture (single high-performance attachment vs. scalable, low-complexity fleet).
 
-
-# References
 
 ## References
 

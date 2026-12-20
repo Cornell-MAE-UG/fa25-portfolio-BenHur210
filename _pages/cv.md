@@ -10,7 +10,7 @@ collection: pages
 [Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
 
 
-**Email:** [hh785@cornell.edu](mailto:netID@cornell.edu) | | | **Phone:** +646 620 2460
+**Email:** [hh785@cornell.edu](mailto:hh785@cornell.edu) | | | **Phone:** +646 620 2460
 
 ---
 
