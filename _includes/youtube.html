@@ -1,0 +1,16 @@
+{% comment %}
+  Responsive YouTube embed.
+  Usage: {% include youtube.html id="VIDEO_ID" title="Caption" short=true %}
+  Set short=true for vertical YouTube Shorts.
+{% endcomment %}
+<figure class="video-embed{% if include.short %} video-embed--short{% endif %}">
+  <div class="video-embed__frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ include.id }}?rel=0"
+            title="{{ include.title | default: 'Project video' | escape }}"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+  </div>
+  {% if include.title %}<figcaption>{{ include.title }}</figcaption>{% endif %}
+</figure>

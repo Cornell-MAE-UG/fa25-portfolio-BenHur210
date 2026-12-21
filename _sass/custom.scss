@@ -258,3 +258,75 @@ main img + em {
   color: #666;
   margin-bottom: 1.5rem;
 }
+
+/* Embedded videos (see _includes/youtube.html) */
+.video-embed {
+  margin: 1rem auto 1.5rem;
+  max-width: 100%;
+
+  &__frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  }
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  &--short {
+    max-width: 340px;
+
+    .video-embed__frame { aspect-ratio: 9 / 16; }
+  }
+
+  figcaption {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 0.5rem;
+  }
+}
+
+/* Side-by-side photos with captions */
+.figure-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 1rem 0 1.5rem;
+
+  figure { margin: 0; }
+
+  img {
+    width: 100%;
+    margin: 0;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  figcaption {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 0.4rem;
+  }
+}
+
+/* Section jump links at the top of long project pages */
+.section-nav {
+  font-size: 0.9rem;
+  padding: 0.75rem 1rem;
+  background: #f5f6f8;
+  border-radius: 8px;
+  margin: 1rem 0 1.5rem;
+
+  ol { margin: 0.25rem 0 0; padding-left: 1.25rem; }
+}
