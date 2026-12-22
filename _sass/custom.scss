@@ -330,3 +330,13 @@ main img + em {
 
   ol { margin: 0.25rem 0 0; padding-left: 1.25rem; }
 }
+
+/* Groups on the Projects page */
+.project-section { margin-bottom: 2.5rem; }
+
+/* Spacing for data tables on project pages */
+main table {
+  margin: 1rem 0 1.5rem;
+
+  th, td { padding: 4px 12px 4px 0; vertical-align: top; }
+}
