@@ -36,7 +36,8 @@
   </header>
   
   
-  <main class="container">
+  {% comment %} Project pages and the CV are mostly text, so they get a narrower reading column. {% endcomment %}
+  <main class="container{% if page.collection == 'projects' or page.url == '/cv/' %} reading{% endif %}">
     {{ content }}
   </main>
 
