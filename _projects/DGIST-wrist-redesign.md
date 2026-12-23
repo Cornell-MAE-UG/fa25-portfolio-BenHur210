@@ -161,7 +161,7 @@ I ran two static studies in SolidWorks Simulation: one on a single fork at peak 
 | Connectors | 4 bolts | 49 bolts, 2 bearings |
 | Element size | 1.6 to 7.8 mm | 0.8 to 16.9 mm |
 
-Both studies are linear elastic, so the stresses do not depend on the temper of the aluminum, but the factors of safety do. The ones below are for **7075-T6**, which yields at about 505 MPa.
+Both studies are linear elastic. Factors of safety are against yield of the 7075-T6 links, about 505 MPa.
 
 ### Case 1: peak motor torque
 
@@ -187,7 +187,7 @@ A robot arm that works near people and objects will eventually hit something. I 
 ![Von Mises stress in the wrist assembly under a 10,000 N load.]({{ '/assets/images/dgist-sim-impact-stress.jpg' | relative_url }})
 *Case 2: von Mises stress, peaking at 345 MPa.*
 
-In 7075-T6 the wrist stays below yield, with a factor of safety of about 1.5. The temper matters here: annealed 7075 yields at only about 95 MPa and would not survive this load.
+The wrist stays below yield, with a factor of safety of about 1.5.
 
 ### What these studies leave out
 
@@ -204,6 +204,8 @@ The next steps I proposed were to:
 - 3D print a prototype and rework the tolerances from it.
 - Take more weight out of the fork and housing, since the torque case has margin to spare.
 - Add countersunk holes, chamfers and fillets.
+
+I would also follow the static impact case with an energy-based one: a drop test or explicit dynamic simulation with a set hammer mass and speed. The real peak force depends on how long the contact lasts and how stiff both parts are, which a static load cannot capture.
 
 ![The motor housing loaded in a 3D-printing slicer.]({{ '/assets/images/dgist-print-slicer.jpg' | relative_url }}){: style="max-height: 340px; width: auto;"}
 *The housing set up in a 3D-printing slicer.*
