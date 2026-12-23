@@ -8,8 +8,10 @@ show_hero: false
 technologies: [Client discovery, Concept design, Rapid mock-ups, CAD, 3D printing, Servo actuation, Benchtop testing]
 ---
 
-*MAE 2250, Spring 2026. Team: The Bug Busting Crew (Group W6).*  
+*MAE 2250, Spring 2026. Team: The Bug Busting Crew (Group W6): Roman Bicknell, Grant Corso, Benjamin Hur, Monna Li and Gwendolyn Simon.*  
 *Client(s): Cornell CALS Extension / E&J Gallo Winery / National Grape*
+
+**My role:** I did the CAD and 3D printing for the arm's two bottom-most "wrist" joints.
 
 <nav class="section-nav" markdown="1">
 **On this page**
