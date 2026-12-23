@@ -9,71 +9,96 @@ collection: pages
 
 [Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
 
-
-**Email:** [hh785@cornell.edu](mailto:hh785@cornell.edu) | | | **Phone:** +646 620 2460
-
----
-
-#### Objective
-Aspiring engineering student with a strong foundation in math. Passionate about CAD and eager to apply my knowledge in real-world applications.
+**Email:** [hh785@cornell.edu](mailto:hh785@cornell.edu) &nbsp;·&nbsp; **Phone:** +1 646-620-2460
 
 ---
 
-#### Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  GPA: 3.8/4.0 | Graduation: May, 2028
+### Education
 
-- **Stuyvesant High School**  
-  *High School Diploma*  
-  Graduation: [June, 2024]
+**Cornell University**, Ithaca, NY  
+*B.S. in Mechanical Engineering, expected May 2028*
 
----
+- GPA: 3.706/4.0
+- Relevant coursework: Statics and Mechanics of Solids, Dynamics, Thermodynamics, Introduction to Mechanical Design, Introduction to Circuits, Differential Equations, Linear Algebra, and Oscillations, Waves, and Quantum Mechanics
 
-#### Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, STAAD.Pro  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Lathe, Bandsaw, Endmill 
+**Stuyvesant High School**, New York, NY  
+*High School Diploma, June 2024*
 
 ---
 
-#### Projects
-- **Cornell Steel Bridge Project Team**:
-  *Student-run project team that competes in an ASCE annual competition under the same name*  
-  - Organized design intensives (work sessions) to meet timeline goals
-  - Coordinated across subteams to ensure standardized interpretation of analysis results by the end of each session
-  - Developed curriculum for new member education on Fusion 360
- 
+### Research and Work Experience
 
-- **Engineering Design Bootcamp Autodesk NACME**:  
-  *Short, summer-long formal course on Fusion*  
-  - Underwent formal Fusion 360 training to expand on previously learnt skills, such as parametric modeling and using different workspaces such as the forms workspace, the animation workspace, and creating useful engineering drawings
-  - Obtained the Autodesk Certified User: Fusion certificate through a proctored exam
+**Cornell Cervicheck Research Group**, Ithaca, NY  
+*Design, September 2026 – Present*
 
+- Working on a cervical probe intended to help predict preterm birth
+- Documented the probe's legacy vacuum system and created a bill of materials for replicating it
+- Designed the interface connecting the skinny animal testing probe to its housing, so that the pneumatics and electronics connect safely and securely inside
+- Designing an enclosure for the pneumatic and electronic components, focused on organization, physical failsafes against leaks, and easy access for repairs
 
----
+**DGIST Motion Control Lab**, Daegu, South Korea  
+*Research Intern, June 2026 – August 2026*
 
-#### Work Experience
-- **UpnUp Education - SAT English and Math Teacher**  
-  July, 2023 - March,2024  
-  - Streamlined student feedback structure into an online process instead of having it take up time in class
-  - Used various spreadsheet tools to quantify student progress across practice exams
+- Redesigned two wrist links for the lab's robotic arm in SolidWorks, cutting link mass by about 44% (4 kg to 2.25 kg, not counting motors)
+- Checked the design with static FEA in SolidWorks Simulation, with a minimum factor of safety of about 8 at peak motor torque and about 1.5 under a 10,000 N impact load
+- Researched and selected motors, harmonic drives, encoders, and bearings to meet the lab's specifications, and designed a custom housing around them
+- Project page: [Robotic Arm Wrist Redesign]({{ "/projects/DGIST-wrist-redesign/" | relative_url }})
 
+**Cornell MAE 2030: Dynamics**, Ithaca, NY  
+*Teaching Assistant, February 2026 – May 2026*
 
----
+- Led discussion sections for a group of 13 students, guiding them through practice problems
+- Held office hours, and proctored, graded, and scanned exams
 
-#### Achievements & Certifications
-- Gates Millenium Scholar, Gates Foundation, 2024  
-- New York State Seal of Biliteracy (Spanish), New York State, 2024  
+**UpnUp Education**  
+*SAT English and Math Teacher, July 2023 – March 2024*
 
----
-
-#### Extracurricular Activities
-- Member of Cornell Brazilian Jiu Jutsu
+- Moved student feedback to an online process so that it no longer took up class time
+- Used spreadsheets to track student progress across practice exams
 
 ---
 
-#### References
-Available upon request.
+### Project Teams and Training
+
+**Cornell DEBUT Project Team**, Ithaca, NY  
+*Design, Team 1B, September 2026 – Present*
+
+- Came up with 8 potential medical device solutions to existing problems, and developed ideas based on market feasibility, cost, and impact
+- Reached out to 5 stakeholders and scheduled meetings to discuss a device idea's potential
+
+**Cornell Steel Bridge Project Team**, Ithaca, NY  
+*Design Lead, October 2024 – May 2026*
+
+- Organized weekly design work sessions to meet timeline goals
+- Coordinated across subteams to standardize analysis procedures and how results were interpreted
+- Developed the Fusion 360 curriculum for new members and led the Freshman Design Project, teaching STAAD.Pro and Fusion 360 by having freshmen design their own bridges for a past competition
+- Researched using OpenSTAAD code to automatically optimize section properties (width, height, gauge) within a given bridge envelope
+
+**Engineering Design Bootcamp, NACME and Autodesk**  
+*July 2025 – August 2025*
+
+- Completed formal Fusion 360 training in parametric modeling, the form and animation workspaces, and engineering drawings
 
 ---
+
+### Skills
+
+- **CAD and analysis:** Fusion 360, SolidWorks, SolidWorks Simulation, STAAD.Pro, Ansys Mechanical
+- **Programming:** Python, MATLAB
+- **Fabrication:** 3D printing, lathe, end mill, bandsaw
+- **Other software:** Microsoft 365
+
+---
+
+### Honors and Certifications
+
+- Gates Millennium Scholar, 2024
+- National Merit Scholarship Semifinalist
+- New York State Seal of Biliteracy (Spanish), 2024
+- Autodesk Certified User: Fusion, 2025
+
+---
+
+### Interests
+
+Cooking, piano, snowboarding, and Brazilian jiu-jitsu (Cornell Brazilian Jiu-Jitsu member)
